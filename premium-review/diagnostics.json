@@ -1,0 +1,106 @@
+{
+  "groups": {
+    "Higher priced": [
+      38217,
+      29543
+    ],
+    "Lower priced": [
+      114976,
+      106145
+    ],
+    "No baseline": [
+      0,
+      2614
+    ]
+  },
+  "common_store_count": 1093,
+  "june_store_count": 1360,
+  "july_store_count": 1257,
+  "common_stores": {
+    "Higher priced": [
+      37202,
+      29031
+    ],
+    "Lower priced": [
+      112365,
+      103799
+    ],
+    "No baseline": [
+      0,
+      2572
+    ]
+  },
+  "matched_store_item": {
+    "Higher priced": [
+      18544,
+      16892
+    ],
+    "Lower priced": [
+      59641,
+      64633
+    ]
+  },
+  "top_declines": [
+    [
+      -7202,
+      [
+        "88296",
+        750
+      ],
+      "Patron Silver",
+      [
+        17319,
+        10117
+      ]
+    ],
+    [
+      -2150,
+      [
+        "89175",
+        750
+      ],
+      "Don Julio Anejo",
+      [
+        2246,
+        96
+      ]
+    ],
+    [
+      -690,
+      [
+        "89164",
+        750
+      ],
+      "Don Julio 1942",
+      [
+        882,
+        192
+      ]
+    ],
+    [
+      -673,
+      [
+        "89200",
+        750
+      ],
+      "Don Julio 70th Anniversary",
+      [
+        742,
+        69
+      ]
+    ],
+    [
+      -662,
+      [
+        "89626",
+        750
+      ],
+      "Patron Reposado",
+      [
+        1097,
+        435
+      ]
+    ]
+  ],
+  "top5_higher_net_decline_share": 1.311620936130966
+}

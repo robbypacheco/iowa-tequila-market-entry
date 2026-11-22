@@ -1,0 +1,429 @@
+﻿Item number,Item description,Source category,Bottle ml,Baseline price 750 ml,Price group,Month,Month number,Bottle quantity,Purchase dollars,Liters,Invoice lines
+100306,Patron Extra Anejo,100% Agave Tequila,750,70.49,Higher priced,June,6,86,6062.14,64.5,25
+100306,Patron Extra Anejo,100% Agave Tequila,750,70.49,Higher priced,July,7,59,4158.91,44.25,18
+4043,Hornitos Plata with Shot Glasses,100% Agave Tequila,750,0,No baseline,June,6,0,0.0,0.0,0
+4043,Hornitos Plata with Shot Glasses,100% Agave Tequila,750,0,No baseline,July,7,37,749.25,27.75,22
+4044,Hornitos Reposado w/Glasses,100% Agave Tequila,750,0,No baseline,June,6,0,0.0,0.0,0
+4044,Hornitos Reposado w/Glasses,100% Agave Tequila,750,0,No baseline,July,7,97,1964.25,72.75,21
+64920,Dulce Vida Grapefruit,100% Agave Tequila,750,17.30725191,Lower priced,June,6,84,1386.0,63.0,14
+64920,Dulce Vida Grapefruit,100% Agave Tequila,750,17.30725191,Lower priced,July,7,101,1893.75,75.75,13
+64922,Dulce Vida Lime,100% Agave Tequila,750,17.2173913,Lower priced,June,6,172,2838.0,129.0,31
+64922,Dulce Vida Lime,100% Agave Tequila,750,17.2173913,Lower priced,July,7,173,3243.75,129.75,31
+64933,1800 Coconut,100% Agave Tequila,750,23.74224352,Lower priced,June,6,218,5225.46,163.5,50
+64933,1800 Coconut,100% Agave Tequila,750,23.74224352,Lower priced,July,7,113,2708.61,84.75,34
+66665,Santo Puro Mezquila,100% Agave Tequila,750,0,No baseline,June,6,0,0.0,0.0,0
+66665,Santo Puro Mezquila,100% Agave Tequila,750,0,No baseline,July,7,61,2795.63,45.75,18
+66993,21Seeds Cucumber Jalapeno Tequila,Mixto Tequila,750,0,No baseline,June,6,0,0.0,0.0,0
+66993,21Seeds Cucumber Jalapeno Tequila,Mixto Tequila,750,0,No baseline,July,7,74,2220.0,55.5,22
+66994,21Seeds Grapefruit Hibiscus,Mixto Tequila,750,0,No baseline,June,6,0,0.0,0.0,0
+66994,21Seeds Grapefruit Hibiscus,Mixto Tequila,750,0,No baseline,July,7,66,1980.0,49.5,16
+66997,21Seeds Valencia Orange Tequila,Mixto Tequila,750,0,No baseline,June,6,0,0.0,0.0,0
+66997,21Seeds Valencia Orange Tequila,Mixto Tequila,750,0,No baseline,July,7,72,2160.0,54.0,22
+77218,Sol Del Sur Tequila & Liqueur,Mixto Tequila,1000,5.625,Lower priced,June,6,54,405.0,54.0,6
+77218,Sol Del Sur Tequila & Liqueur,Mixto Tequila,1000,5.625,Lower priced,July,7,89,667.5,89.0,5
+87150,Avion Silver,100% Agave Tequila,750,31.47,Higher priced,June,6,517,16269.99,387.75,79
+87150,Avion Silver,100% Agave Tequila,750,31.47,Higher priced,July,7,398,12525.06,298.5,61
+87151,Avion Silver Mini,100% Agave Tequila,50,90.45,Higher priced,June,6,0,0.0,0.0,0
+87151,Avion Silver Mini,100% Agave Tequila,50,90.45,Higher priced,July,7,300,1809.0,15.0,8
+87152,Avion Silver,100% Agave Tequila,375,31.48,Higher priced,June,6,192,3022.08,71.98,18
+87152,Avion Silver,100% Agave Tequila,375,31.48,Higher priced,July,7,192,3022.08,71.99,11
+87250,Cabo Wabo Blanco,100% Agave Tequila,750,28.5,Higher priced,June,6,261,7438.5,195.75,75
+87250,Cabo Wabo Blanco,100% Agave Tequila,750,28.5,Higher priced,July,7,346,9861.0,259.5,76
+87266,Casa Noble Crystal,100% Agave Tequila,750,39.06,Higher priced,June,6,183,7147.98,137.25,41
+87266,Casa Noble Crystal,100% Agave Tequila,750,39.06,Higher priced,July,7,125,4882.5,93.75,31
+87280,Casamigos Blanco,100% Agave Tequila,750,40.26,Higher priced,June,6,1337,53827.62,1002.75,210
+87280,Casamigos Blanco,100% Agave Tequila,750,40.26,Higher priced,July,7,1921,77339.46,1440.75,75
+87282,Casamigos Blanco,100% Agave Tequila,375,0,No baseline,June,6,0,0.0,0.0,0
+87282,Casamigos Blanco,100% Agave Tequila,375,0,No baseline,July,7,540,11340.0,202.49,31
+87306,Cazadores Blanco,100% Agave Tequila,750,21.0,Lower priced,June,6,183,3843.0,137.25,31
+87306,Cazadores Blanco,100% Agave Tequila,750,21.0,Lower priced,July,7,171,3591.0,128.25,32
+87369,Codigo 1530 Tequila Blanco,100% Agave Tequila,750,37.5,Higher priced,June,6,203,7612.5,152.25,37
+87369,Codigo 1530 Tequila Blanco,100% Agave Tequila,750,37.5,Higher priced,July,7,210,7875.0,157.5,43
+87370,Codigo 1530 Tequila Rosa Blanco,100% Agave Tequila,750,48.75,Higher priced,June,6,6,292.5,4.5,1
+87370,Codigo 1530 Tequila Rosa Blanco,100% Agave Tequila,750,48.75,Higher priced,July,7,226,11017.5,169.5,41
+87375,Tequila Comisario Blanco,100% Agave Tequila,750,0,No baseline,June,6,0,0.0,0.0,0
+87375,Tequila Comisario Blanco,100% Agave Tequila,750,0,No baseline,July,7,81,2592.0,60.75,18
+87380,Corazon de Agave Blanco,100% Agave Tequila,750,17.63,Lower priced,June,6,911,16060.93,683.25,31
+87380,Corazon de Agave Blanco,100% Agave Tequila,750,17.63,Lower priced,July,7,0,0.0,0.0,0
+87385,Corralejo Silver,100% Agave Tequila,750,22.5,Lower priced,June,6,130,2925.0,97.5,26
+87385,Corralejo Silver,100% Agave Tequila,750,22.5,Lower priced,July,7,125,2812.5,93.75,27
+87389,Conciere Silver Tequila,Mixto Tequila,1000,8.3625,Lower priced,June,6,18,200.7,18.0,3
+87389,Conciere Silver Tequila,Mixto Tequila,1000,8.3625,Lower priced,July,7,2,22.3,2.0,1
+87401,Jose Cuervo Especial Silver Mini,100% Agave Tequila,50,258.75,Higher priced,June,6,395,6813.75,19.75,71
+87401,Jose Cuervo Especial Silver Mini,100% Agave Tequila,50,258.75,Higher priced,July,7,228,3933.0,11.4,53
+87403,Jose Cuervo Especial Silver,Mixto Tequila,375,17.73571259,Lower priced,June,6,4130,37170.0,1548.57,206
+87403,Jose Cuervo Especial Silver,Mixto Tequila,375,17.73571259,Lower priced,July,7,3337,30033.0,1251.17,232
+87406,Jose Cuervo Reserva De La Familia Platino,100% Agave Tequila,750,48.15,Higher priced,June,6,10,481.5,7.5,7
+87406,Jose Cuervo Reserva De La Familia Platino,100% Agave Tequila,750,48.15,Higher priced,July,7,45,2166.75,33.75,13
+87408,Jose Cuervo Especial Silver,Mixto Tequila,750,16.61,Lower priced,June,6,6749,112100.89,5061.75,637
+87408,Jose Cuervo Especial Silver,Mixto Tequila,750,16.61,Lower priced,July,7,5005,83133.05,3753.75,596
+87409,Jose Cuervo Especial Silver,Mixto Tequila,1000,14.93239547,Lower priced,June,6,1906,38596.5,1906.0,147
+87409,Jose Cuervo Especial Silver,Mixto Tequila,1000,14.93239547,Lower priced,July,7,1240,25110.0,1240.0,112
+87410,Jose Cuervo Especial Silver,Mixto Tequila,1750,13.82142857,Lower priced,June,6,800,25800.0,1400.0,134
+87410,Jose Cuervo Especial Silver,Mixto Tequila,1750,13.82142857,Lower priced,July,7,600,19350.0,1050.0,100
+87484,Don Julio Blanco,100% Agave Tequila,375,43.48,Higher priced,June,6,324,7043.76,121.48,17
+87484,Don Julio Blanco,100% Agave Tequila,375,43.48,Higher priced,July,7,1296,28175.04,485.98,53
+87485,Don Julio Blanco,100% Agave Tequila,750,44.25,Higher priced,June,6,1391,61551.75,1043.25,138
+87485,Don Julio Blanco,100% Agave Tequila,750,44.25,Higher priced,July,7,2198,97261.5,1648.5,224
+87499,Dulce Vida Blanco,100% Agave Tequila,750,20.25897436,Lower priced,June,6,182,3549.0,136.5,23
+87499,Dulce Vida Blanco,100% Agave Tequila,750,20.25897436,Lower priced,July,7,152,3420.0,114.0,29
+87508,1800 Silver Mini,100% Agave Tequila,50,497.25,Higher priced,June,6,114,3779.1,5.7,43
+87508,1800 Silver Mini,100% Agave Tequila,50,497.25,Higher priced,July,7,60,1989.0,3.0,17
+87509,1800 Silver,100% Agave Tequila,375,26.88,Higher priced,June,6,445,5980.8,166.82,42
+87509,1800 Silver,100% Agave Tequila,375,26.88,Higher priced,July,7,589,7916.16,220.79,66
+87510,1800 Silver,100% Agave Tequila,750,23.66697125,Lower priced,June,6,2419,57983.43,1814.25,314
+87510,1800 Silver,100% Agave Tequila,750,23.66697125,Lower priced,July,7,1620,38831.4,1215.0,262
+87511,1800 Silver,100% Agave Tequila,1000,20.05226365,Lower priced,June,6,823,22221.0,823.0,71
+87511,1800 Silver,100% Agave Tequila,1000,20.05226365,Lower priced,July,7,671,18117.0,671.0,80
+87563,DeLeon Platinum,100% Agave Tequila,750,0,No baseline,June,6,0,0.0,0.0,0
+87563,DeLeon Platinum,100% Agave Tequila,750,0,No baseline,July,7,472,14155.28,354.0,58
+87589,El Jimador Silver,100% Agave Tequila,750,18.51,Lower priced,June,6,1107,20490.57,830.25,130
+87589,El Jimador Silver,100% Agave Tequila,750,18.51,Lower priced,July,7,681,12605.31,510.75,66
+87596,El Mayor Blanco,100% Agave Tequila,750,21.17172211,Lower priced,June,6,383,8330.25,287.25,66
+87596,El Mayor Blanco,100% Agave Tequila,750,21.17172211,Lower priced,July,7,278,6046.5,208.5,58
+87619,Espolon Blanco,100% Agave Tequila,750,21.39512384,Lower priced,June,6,790,17182.5,592.5,73
+87619,Espolon Blanco,100% Agave Tequila,750,21.39512384,Lower priced,July,7,1323,28775.25,992.25,98
+87643,Familia Camarena Silver,100% Agave Tequila,750,18.75,Lower priced,June,6,876,16425.0,657.0,107
+87643,Familia Camarena Silver,100% Agave Tequila,750,18.75,Lower priced,July,7,990,18562.5,742.5,113
+87646,Exotico Blanco,100% Agave Tequila,750,16.5,Lower priced,June,6,1925,31762.5,1443.75,102
+87646,Exotico Blanco,100% Agave Tequila,750,16.5,Lower priced,July,7,554,9141.0,415.5,71
+87647,Exotico Blanco,100% Agave Tequila,1000,13.36334637,Lower priced,June,6,384,6912.0,384.0,17
+87647,Exotico Blanco,100% Agave Tequila,1000,13.36334637,Lower priced,July,7,1537,27666.0,1537.0,47
+87849,Herradura Sliver,100% Agave Tequila,750,38.93,Higher priced,June,6,330,12846.9,247.5,64
+87849,Herradura Sliver,100% Agave Tequila,750,38.93,Higher priced,July,7,89,3464.77,66.75,21
+87872,JAJA BLANCO TEQUILA,Mixto Tequila,750,31.5,Higher priced,June,6,44,1386.0,33.0,11
+87872,JAJA BLANCO TEQUILA,Mixto Tequila,750,31.5,Higher priced,July,7,73,2299.5,54.75,15
+87936,Juarez Silver,Mixto Tequila,750,11.25,Lower priced,June,6,460,5175.0,345.0,69
+87936,Juarez Silver,Mixto Tequila,750,11.25,Lower priced,July,7,398,4477.5,298.5,60
+87937,Juarez Silver,Mixto Tequila,1000,8.8125,Lower priced,June,6,3774,44344.5,3774.0,194
+87937,Juarez Silver,Mixto Tequila,1000,8.8125,Lower priced,July,7,3479,40878.25,3479.0,163
+87938,Juarez Silver,Mixto Tequila,1750,9.64285714,Lower priced,June,6,431,9697.5,754.25,50
+87938,Juarez Silver,Mixto Tequila,1750,9.64285714,Lower priced,July,7,312,7020.0,546.0,45
+87997,La Prima White,Mixto Tequila,1000,8.2575,Lower priced,June,6,204,2246.04,204.0,12
+87997,La Prima White,Mixto Tequila,1000,8.2575,Lower priced,July,7,641,7057.41,641.0,35
+88015,Lunazul Blanco,100% Agave Tequila,1750,12.85714286,Lower priced,June,6,35,1050.0,61.25,6
+88015,Lunazul Blanco,100% Agave Tequila,1750,12.85714286,Lower priced,July,7,29,870.0,50.75,8
+88018,Lunazul Blanco,100% Agave Tequila,750,16.5,Lower priced,June,6,742,12243.0,556.5,86
+88018,Lunazul Blanco,100% Agave Tequila,750,16.5,Lower priced,July,7,704,11616.0,528.0,74
+88036,Margaritaville Silver Tequila,100% Agave Tequila,750,9.06442844,Lower priced,June,6,2029,17034.75,1521.75,174
+88036,Margaritaville Silver Tequila,100% Agave Tequila,750,9.06442844,Lower priced,July,7,1614,15175.62,1210.5,153
+88116,Milagro Silver,100% Agave Tequila,750,24.75,Lower priced,June,6,551,13637.25,413.25,95
+88116,Milagro Silver,100% Agave Tequila,750,24.75,Lower priced,July,7,742,18364.5,556.5,90
+88118,Milagro Silver,100% Agave Tequila,1750,17.67857143,Lower priced,June,6,16,660.0,28.0,4
+88118,Milagro Silver,100% Agave Tequila,1750,17.67857143,Lower priced,July,7,10,412.5,17.5,4
+88120,Milagro Select Barrel Silver Tequila,100% Agave Tequila,750,41.25,Higher priced,June,6,27,1113.75,20.25,10
+88120,Milagro Select Barrel Silver Tequila,100% Agave Tequila,750,41.25,Higher priced,July,7,24,990.0,18.0,7
+88147,Montezuma White,Mixto Tequila,1000,7.8975,Lower priced,June,6,801,8434.53,801.0,24
+88147,Montezuma White,Mixto Tequila,1000,7.8975,Lower priced,July,7,690,7265.7,690.0,17
+88172,Santo Tequila Reposado,100% Agave Tequila,750,0,No baseline,June,6,0,0.0,0.0,0
+88172,Santo Tequila Reposado,100% Agave Tequila,750,0,No baseline,July,7,178,6141.0,133.5,49
+88185,Olmeca Altos Plata,100% Agave Tequila,375,22.48,Lower priced,June,6,629,7069.96,235.78,56
+88185,Olmeca Altos Plata,100% Agave Tequila,375,22.48,Lower priced,July,7,334,3754.16,125.19,37
+88186,Olmeca Altos Plata,100% Agave Tequila,750,21.0,Lower priced,June,6,2022,42462.0,1516.5,148
+88186,Olmeca Altos Plata,100% Agave Tequila,750,21.0,Lower priced,July,7,1661,34881.0,1245.75,133
+88188,Olmeca Altos Plata,100% Agave Tequila,1750,16.05857143,Lower priced,June,6,213,7981.11,372.75,21
+88188,Olmeca Altos Plata,100% Agave Tequila,1750,16.05857143,Lower priced,July,7,135,5058.45,236.25,14
+88205,Hornitos Cristalino,100% Agave Tequila,750,23.61,Lower priced,June,6,159,3753.99,119.25,25
+88205,Hornitos Cristalino,100% Agave Tequila,750,23.61,Lower priced,July,7,143,3432.0,107.25,31
+88290,Patron Silver,100% Agave Tequila,200,50.625,Higher priced,June,6,495,6682.5,99.0,47
+88290,Patron Silver,100% Agave Tequila,200,50.625,Higher priced,July,7,0,0.0,0.0,0
+88294,Patron Silver,100% Agave Tequila,375,43.5,Higher priced,June,6,524,11397.0,196.44,56
+88294,Patron Silver,100% Agave Tequila,375,43.5,Higher priced,July,7,0,0.0,0.0,0
+88296,Patron Silver,100% Agave Tequila,750,41.25,Higher priced,June,6,17319,714408.75,12989.25,867
+88296,Patron Silver,100% Agave Tequila,750,41.25,Higher priced,July,7,10117,417326.25,7587.75,448
+88298,Patron Silver,100% Agave Tequila,1750,37.28571429,Higher priced,June,6,326,28362.0,570.5,121
+88298,Patron Silver,100% Agave Tequila,1750,37.28571429,Higher priced,July,7,296,25752.0,518.0,119
+88354,Teremana Blanco Tequila,100% Agave Tequila,375,24.06,Lower priced,June,6,102,1227.06,38.21,21
+88354,Teremana Blanco Tequila,100% Agave Tequila,375,24.06,Lower priced,July,7,242,2911.26,90.71,28
+88355,Teremana Blanco Tequila,100% Agave Tequila,1000,19.6425,Lower priced,June,6,24,628.56,24.0,4
+88355,Teremana Blanco Tequila,100% Agave Tequila,1000,19.6425,Lower priced,July,7,97,2540.43,97.0,14
+88356,Prospero Blanco Tequila,100% Agave Tequila,750,0,No baseline,June,6,0,0.0,0.0,0
+88356,Prospero Blanco Tequila,100% Agave Tequila,750,0,No baseline,July,7,112,3108.0,84.0,25
+88361,Cincoro Anejo Tequila,100% Agave Tequila,750,97.5,Higher priced,June,6,86,8385.0,64.5,33
+88361,Cincoro Anejo Tequila,100% Agave Tequila,750,97.5,Higher priced,July,7,54,5265.0,40.5,28
+88363,Cincoro Reposado Tequila,100% Agave Tequila,750,75.0,Higher priced,June,6,55,4125.0,41.25,25
+88363,Cincoro Reposado Tequila,100% Agave Tequila,750,75.0,Higher priced,July,7,44,3300.0,33.0,29
+88367,Cincoro Blanco Tequila,100% Agave Tequila,750,60.0,Higher priced,June,6,76,4560.0,57.0,28
+88367,Cincoro Blanco Tequila,100% Agave Tequila,750,60.0,Higher priced,July,7,56,3360.0,42.0,25
+88369,Teremana Reposado Tequila,100% Agave Tequila,375,27.1,Higher priced,June,6,78,1056.9,29.22,16
+88369,Teremana Reposado Tequila,100% Agave Tequila,375,27.1,Higher priced,July,7,140,1897.0,52.49,13
+88371,Teremana Blanco Tequila,100% Agave Tequila,750,22.41,Lower priced,June,6,1318,29536.38,988.5,209
+88371,Teremana Blanco Tequila,100% Agave Tequila,750,22.41,Lower priced,July,7,2775,62187.75,2081.25,271
+88372,Teremana Reposado Tequila,100% Agave Tequila,750,24.65,Lower priced,June,6,816,20114.4,612.0,144
+88372,Teremana Reposado Tequila,100% Agave Tequila,750,24.65,Lower priced,July,7,1440,35496.0,1080.0,168
+88375,Teremana Reposado Tequila,100% Agave Tequila,1000,21.3225,Lower priced,June,6,32,909.76,32.0,10
+88375,Teremana Reposado Tequila,100% Agave Tequila,1000,21.3225,Lower priced,July,7,39,1108.77,39.0,8
+88458,Santo Fino Blanco Tequila,100% Agave Tequila,750,0,No baseline,June,6,0,0.0,0.0,0
+88458,Santo Fino Blanco Tequila,100% Agave Tequila,750,0,No baseline,July,7,82,2644.5,61.5,20
+88464,Villa One Silver Tequila,100% Agave Tequila,750,0,No baseline,June,6,0,0.0,0.0,0
+88464,Villa One Silver Tequila,100% Agave Tequila,750,0,No baseline,July,7,44,1322.2,33.0,9
+88522,Libelula Tequila,100% Agave Tequila,750,19.38,Lower priced,June,6,92,1782.96,69.0,9
+88522,Libelula Tequila,100% Agave Tequila,750,19.38,Lower priced,July,7,34,658.92,25.5,5
+88540,Hornitos Lime Shot,100% Agave Tequila,750,20.25,Lower priced,June,6,378,7654.5,283.5,55
+88540,Hornitos Lime Shot,100% Agave Tequila,750,20.25,Lower priced,July,7,387,7836.75,290.25,60
+88548,Hornitos Plata,100% Agave Tequila,750,20.25,Lower priced,June,6,2048,41472.0,1536.0,230
+88548,Hornitos Plata,100% Agave Tequila,750,20.25,Lower priced,July,7,1745,35336.25,1308.75,187
+88556,Sauza Blanco Silver,Mixto Tequila,750,15.75,Lower priced,June,6,1324,20853.0,993.0,152
+88556,Sauza Blanco Silver,Mixto Tequila,750,15.75,Lower priced,July,7,1229,19356.75,921.75,121
+88566,Tres Generaciones Plata,100% Agave Tequila,750,28.5,Higher priced,June,6,185,5272.5,138.75,36
+88566,Tres Generaciones Plata,100% Agave Tequila,750,28.5,Higher priced,July,7,53,1510.5,39.75,14
+88570,Tres Generaciones Reposado,100% Agave Tequila,750,30.0,Higher priced,June,6,117,3510.0,87.75,32
+88570,Tres Generaciones Reposado,100% Agave Tequila,750,30.0,Higher priced,July,7,73,2190.0,54.75,19
+88584,Conciere Gold Tequila,Mixto Tequila,1000,8.3625,Lower priced,June,6,14,156.1,14.0,2
+88584,Conciere Gold Tequila,Mixto Tequila,1000,8.3625,Lower priced,July,7,3,33.45,3.0,1
+88602,Solana Agave Blanco,100% Agave Tequila,750,18.72,Lower priced,June,6,328,6140.16,246.0,59
+88602,Solana Agave Blanco,100% Agave Tequila,750,18.72,Lower priced,July,7,339,6346.08,254.25,56
+88652,Codigo 1530 Tequila Reposado,100% Agave Tequila,750,52.5,Higher priced,June,6,6,315.0,4.5,1
+88652,Codigo 1530 Tequila Reposado,100% Agave Tequila,750,52.5,Higher priced,July,7,210,11025.0,157.5,36
+88659,El Jimador Reposado,100% Agave Tequila,750,18.51,Lower priced,June,6,895,16566.45,671.25,98
+88659,El Jimador Reposado,100% Agave Tequila,750,18.51,Lower priced,July,7,469,8681.19,351.75,59
+88741,Clase Azul Reposado,100% Agave Tequila,750,115.26,Higher priced,June,6,114,13139.64,85.5,21
+88741,Clase Azul Reposado,100% Agave Tequila,750,115.26,Higher priced,July,7,120,13831.2,90.0,24
+88766,Tortilla White,Mixto Tequila,750,9.3,Lower priced,June,6,437,4064.1,327.75,64
+88766,Tortilla White,Mixto Tequila,750,9.3,Lower priced,July,7,302,2808.6,226.5,46
+88767,Tortilla White,Mixto Tequila,1000,7.47,Lower priced,June,6,3237,32240.52,3237.0,148
+88767,Tortilla White,Mixto Tequila,1000,7.47,Lower priced,July,7,2340,23306.4,2340.0,116
+88768,Tortilla White,Mixto Tequila,1750,8.12571429,Lower priced,June,6,512,9707.52,896.0,79
+88768,Tortilla White,Mixto Tequila,1750,8.12571429,Lower priced,July,7,543,10295.28,950.25,56
+88833,Casamigos Anejo,100% Agave Tequila,750,46.5,Higher priced,June,6,402,18693.0,301.5,95
+88833,Casamigos Anejo,100% Agave Tequila,750,46.5,Higher priced,July,7,879,40873.5,659.25,128
+88841,Hornitos Black Barrel,100% Agave Tequila,750,23.61,Lower priced,June,6,272,6421.92,204.0,46
+88841,Hornitos Black Barrel,100% Agave Tequila,750,23.61,Lower priced,July,7,181,4344.0,135.75,32
+88915,Codigo 1530 Tequila Anejo,100% Agave Tequila,750,93.75,Higher priced,June,6,120,11250.0,90.0,40
+88915,Codigo 1530 Tequila Anejo,100% Agave Tequila,750,93.75,Higher priced,July,7,59,5531.25,44.25,30
+88922,1800 Cristalino,100% Agave Tequila,750,44.64,Higher priced,June,6,0,0.0,0.0,0
+88922,1800 Cristalino,100% Agave Tequila,750,44.64,Higher priced,July,7,478,21337.92,358.5,59
+88947,Comisario Anejo Tequila,100% Agave Tequila,750,0,No baseline,June,6,0,0.0,0.0,0
+88947,Comisario Anejo Tequila,100% Agave Tequila,750,0,No baseline,July,7,76,3401.0,57.0,19
+88949,Comisario Reposado Tequila,100% Agave Tequila,750,0,No baseline,June,6,0,0.0,0.0,0
+88949,Comisario Reposado Tequila,100% Agave Tequila,750,0,No baseline,July,7,82,3054.5,61.5,21
+89030,Avion Reposado,100% Agave Tequila,750,33.72,Higher priced,June,6,49,1652.28,36.75,16
+89030,Avion Reposado,100% Agave Tequila,750,33.72,Higher priced,July,7,91,3068.52,68.25,26
+89099,Cazadores Anejo,100% Agave Tequila,750,35.0,Higher priced,June,6,69,2415.0,51.75,21
+89099,Cazadores Anejo,100% Agave Tequila,750,35.0,Higher priced,July,7,53,1855.0,39.75,18
+89121,Cazadores Reposado,100% Agave Tequila,750,21.0,Lower priced,June,6,828,17388.0,621.0,114
+89121,Cazadores Reposado,100% Agave Tequila,750,21.0,Lower priced,July,7,545,11445.0,408.75,79
+89136,Cabo Wabo Anejo,100% Agave Tequila,750,37.5,Higher priced,June,6,89,3337.5,66.75,30
+89136,Cabo Wabo Anejo,100% Agave Tequila,750,37.5,Higher priced,July,7,34,1275.0,25.5,14
+89139,Cabo Wabo Reposado,100% Agave Tequila,750,32.25,Higher priced,June,6,451,14544.75,338.25,101
+89139,Cabo Wabo Reposado,100% Agave Tequila,750,32.25,Higher priced,July,7,407,13125.75,305.25,90
+89150,Cabrito Reposado,100% Agave Tequila,750,18.39,Lower priced,June,6,175,3218.25,131.25,24
+89150,Cabrito Reposado,100% Agave Tequila,750,18.39,Lower priced,July,7,80,1471.2,60.0,10
+89154,Don Julio Reposado,100% Agave Tequila,750,47.99,Higher priced,June,6,858,41175.42,643.5,73
+89154,Don Julio Reposado,100% Agave Tequila,750,47.99,Higher priced,July,7,1512,72560.88,1134.0,85
+89164,Don Julio 1942,100% Agave Tequila,750,101.51,Higher priced,June,6,882,89531.82,661.5,96
+89164,Don Julio 1942,100% Agave Tequila,750,101.51,Higher priced,July,7,192,20158.08,144.0,20
+89175,Don Julio Anejo,100% Agave Tequila,750,51.74,Higher priced,June,6,2246,116208.04,1684.5,242
+89175,Don Julio Anejo,100% Agave Tequila,750,51.74,Higher priced,July,7,96,4967.04,72.0,12
+89177,Casamigos Reposado,100% Agave Tequila,750,41.75,Higher priced,June,6,727,30352.25,545.25,148
+89177,Casamigos Reposado,100% Agave Tequila,750,41.75,Higher priced,July,7,1166,48680.5,874.5,145
+89178,El Mayor Anejo,100% Agave Tequila,750,23.39106145,Lower priced,June,6,259,6216.0,194.25,47
+89178,El Mayor Anejo,100% Agave Tequila,750,23.39106145,Lower priced,July,7,144,3456.0,108.0,35
+89182,El Mayor Reposado,100% Agave Tequila,750,21.1618887,Lower priced,June,6,286,6220.5,214.5,48
+89182,El Mayor Reposado,100% Agave Tequila,750,21.1618887,Lower priced,July,7,134,2914.5,100.5,32
+89191,Jose Cuervo Especial Reposado Mini,Mixto Tequila,50,258.75,Higher priced,June,6,2014,34741.5,100.7,552
+89191,Jose Cuervo Especial Reposado Mini,Mixto Tequila,50,258.75,Higher priced,July,7,1751,30204.75,87.55,506
+89193,Jose Cuervo Especial Reposado,Mixto Tequila,200,18.36377508,Lower priced,June,6,5148,27027.0,1029.6,176
+89193,Jose Cuervo Especial Reposado,Mixto Tequila,200,18.36377508,Lower priced,July,7,9129,47927.25,1825.8,328
+89194,Jose Cuervo Especial Reposado Flask,Mixto Tequila,375,17.30815914,Lower priced,June,6,3624,32616.0,1358.62,309
+89194,Jose Cuervo Especial Reposado Flask,Mixto Tequila,375,17.30815914,Lower priced,July,7,0,0.0,0.0,0
+89196,Jose Cuervo Especial Reposado,Mixto Tequila,750,16.61,Lower priced,June,6,11718,194635.98,8788.5,913
+89196,Jose Cuervo Especial Reposado,Mixto Tequila,750,16.61,Lower priced,July,7,5020,83382.2,3765.0,515
+89197,Jose Cuervo Especial Reposado,Mixto Tequila,1000,14.77921153,Lower priced,June,6,0,0.0,0.0,0
+89197,Jose Cuervo Especial Reposado,Mixto Tequila,1000,14.77921153,Lower priced,July,7,7405,149951.25,7405.0,475
+89198,Jose Cuervo Especial Reposado,Mixto Tequila,1750,13.82142857,Lower priced,June,6,3098,99910.5,5421.5,264
+89198,Jose Cuervo Especial Reposado,Mixto Tequila,1750,13.82142857,Lower priced,July,7,1670,53857.5,2922.5,265
+89199,Jose Cuervo Especial Reposado Square,Mixto Tequila,375,17.26555212,Lower priced,June,6,4233,38097.0,1587.14,368
+89199,Jose Cuervo Especial Reposado Square,Mixto Tequila,375,17.26555212,Lower priced,July,7,3611,32499.0,1353.96,295
+89200,Don Julio 70th Anniversary,100% Agave Tequila,750,50.99,Higher priced,June,6,742,37834.58,556.5,112
+89200,Don Julio 70th Anniversary,100% Agave Tequila,750,50.99,Higher priced,July,7,69,3570.06,51.75,7
+89206,1800 Reposado,100% Agave Tequila,750,23.66266743,Lower priced,June,6,767,18384.99,575.25,134
+89206,1800 Reposado,100% Agave Tequila,750,23.66266743,Lower priced,July,7,356,8533.32,267.0,63
+89207,1800 Reposado,100% Agave Tequila,1000,20.09722437,Lower priced,June,6,724,19548.0,724.0,39
+89207,1800 Reposado,100% Agave Tequila,1000,20.09722437,Lower priced,July,7,224,6048.0,224.0,31
+89215,Jose Cuervo Tradicional Reposado,100% Agave Tequila,750,23.97,Lower priced,June,6,409,9803.73,306.75,29
+89215,Jose Cuervo Tradicional Reposado,100% Agave Tequila,750,23.97,Lower priced,July,7,217,5201.49,162.75,36
+89230,1800 Anejo,100% Agave Tequila,750,33.62,Higher priced,June,6,165,5547.3,123.75,43
+89230,1800 Anejo,100% Agave Tequila,750,33.62,Higher priced,July,7,104,3496.48,78.0,40
+89233,Corralejo Anejo,100% Agave Tequila,750,31.5,Higher priced,June,6,111,3496.5,83.25,29
+89233,Corralejo Anejo,100% Agave Tequila,750,31.5,Higher priced,July,7,68,2142.0,51.0,20
+89234,Corazon Anejo,Mixto Tequila,750,22.5,Lower priced,June,6,284,6390.0,213.0,19
+89234,Corazon Anejo,Mixto Tequila,750,22.5,Lower priced,July,7,114,2565.0,85.5,17
+89235,Corazon de Agave Reposado,100% Agave Tequila,750,20.63,Lower priced,June,6,289,5962.07,216.75,22
+89235,Corazon de Agave Reposado,100% Agave Tequila,750,20.63,Lower priced,July,7,192,3960.96,144.0,20
+89242,Corralejo Reposado,100% Agave Tequila,750,24.0,Lower priced,June,6,736,17664.0,552.0,139
+89242,Corralejo Reposado,100% Agave Tequila,750,24.0,Lower priced,July,7,818,19632.0,613.5,116
+89249,Corralejo Reposado,100% Agave Tequila,1750,19.60714286,Lower priced,June,6,119,5444.25,208.25,5
+89249,Corralejo Reposado,100% Agave Tequila,1750,19.60714286,Lower priced,July,7,18,823.5,31.5,6
+89268,El Jimador Reposado,100% Agave Tequila,1750,13.88571429,Lower priced,June,6,168,5443.2,294.0,22
+89268,El Jimador Reposado,100% Agave Tequila,1750,13.88571429,Lower priced,July,7,18,583.2,31.5,1
+89274,El Jimador Anejo,100% Agave Tequila,750,21.56,Lower priced,June,6,227,4894.12,170.25,55
+89274,El Jimador Anejo,100% Agave Tequila,750,21.56,Lower priced,July,7,88,1897.28,66.0,15
+89286,Espolon Reposado,100% Agave Tequila,750,21.38932665,Lower priced,June,6,334,7264.5,250.5,51
+89286,Espolon Reposado,100% Agave Tequila,750,21.38932665,Lower priced,July,7,594,12919.5,445.5,89
+89301,Dorado Gold Tequila,Mixto Tequila,1000,5.76,Lower priced,June,6,935,7180.8,935.0,28
+89301,Dorado Gold Tequila,Mixto Tequila,1000,5.76,Lower priced,July,7,1082,8309.76,1082.0,32
+89329,Herradura Anjeo,100% Agave Tequila,750,45.0,Higher priced,June,6,181,8145.0,135.75,39
+89329,Herradura Anjeo,100% Agave Tequila,750,45.0,Higher priced,July,7,18,810.0,13.5,6
+89339,Herradura Reposado,100% Agave Tequila,750,40.5,Higher priced,June,6,350,14175.0,262.5,65
+89339,Herradura Reposado,100% Agave Tequila,750,40.5,Higher priced,July,7,234,9477.0,175.5,41
+89343,Hussongs Reposado,100% Agave Tequila,750,36.9,Higher priced,June,6,98,3616.2,73.5,28
+89343,Hussongs Reposado,100% Agave Tequila,750,36.9,Higher priced,July,7,103,3800.7,77.25,29
+89386,Juarez Gold,Mixto Tequila,750,11.25,Lower priced,June,6,238,2677.5,178.5,31
+89386,Juarez Gold,Mixto Tequila,750,11.25,Lower priced,July,7,471,5298.75,353.25,68
+89387,Juarez Gold,Mixto Tequila,1000,8.8125,Lower priced,June,6,9906,116395.5,9906.0,189
+89387,Juarez Gold,Mixto Tequila,1000,8.8125,Lower priced,July,7,9103,106960.25,9103.0,181
+89388,Juarez Gold,Mixto Tequila,1750,9.64285714,Lower priced,June,6,475,10687.5,831.25,64
+89388,Juarez Gold,Mixto Tequila,1750,9.64285714,Lower priced,July,7,341,7672.5,596.75,49
+89443,Exotico Reposado,100% Agave Tequila,750,16.5,Lower priced,June,6,852,14058.0,639.0,46
+89443,Exotico Reposado,100% Agave Tequila,750,16.5,Lower priced,July,7,85,1402.5,63.75,19
+89445,Exotico Reposado,100% Agave Tequila,1000,13.36318589,Lower priced,June,6,455,8190.0,455.0,18
+89445,Exotico Reposado,100% Agave Tequila,1000,13.36318589,Lower priced,July,7,676,12168.0,676.0,28
+89447,La Prima Gold,Mixto Tequila,1000,8.2575,Lower priced,June,6,706,7773.06,706.0,34
+89447,La Prima Gold,Mixto Tequila,1000,8.2575,Lower priced,July,7,851,9369.51,851.0,22
+89468,Lunazul Reposado,100% Agave Tequila,750,16.5,Lower priced,June,6,314,5181.0,235.5,42
+89468,Lunazul Reposado,100% Agave Tequila,750,16.5,Lower priced,July,7,361,5956.5,270.75,47
+89470,Lunazul  Reposado,100% Agave Tequila,1750,12.85714286,Lower priced,June,6,65,1950.0,113.75,8
+89470,Lunazul  Reposado,100% Agave Tequila,1750,12.85714286,Lower priced,July,7,42,1260.0,73.5,3
+89496,Margaritaville Gold Tequila,100% Agave Tequila,750,8.94751615,Lower priced,June,6,1493,12529.5,1119.75,140
+89496,Margaritaville Gold Tequila,100% Agave Tequila,750,8.94751615,Lower priced,July,7,1069,10059.29,801.75,120
+89519,Espolon Anejo,100% Agave Tequila,750,26.25,Higher priced,June,6,69,1811.25,51.75,20
+89519,Espolon Anejo,100% Agave Tequila,750,26.25,Higher priced,July,7,82,2152.5,61.5,22
+89533,Familia Camarena Reposado,100% Agave Tequila,750,18.75,Lower priced,June,6,472,8850.0,354.0,63
+89533,Familia Camarena Reposado,100% Agave Tequila,750,18.75,Lower priced,July,7,405,7593.75,303.75,49
+89535,Familia Camarena Reposado,100% Agave Tequila,1000,15.1875,Lower priced,June,6,29,587.25,29.0,5
+89535,Familia Camarena Reposado,100% Agave Tequila,1000,15.1875,Lower priced,July,7,134,2713.5,134.0,14
+89577,Montezuma Gold,Mixto Tequila,1000,7.8975,Lower priced,June,6,7878,82955.34,7878.0,95
+89577,Montezuma Gold,Mixto Tequila,1000,7.8975,Lower priced,July,7,11044,116293.32,11044.0,100
+89583,Milagro Reposado,100% Agave Tequila,750,24.75,Lower priced,June,6,104,2574.0,78.0,27
+89583,Milagro Reposado,100% Agave Tequila,750,24.75,Lower priced,July,7,187,4628.25,140.25,35
+89590,Milagro Select Barrel Reposado,100% Agave Tequila,750,42.75,Higher priced,June,6,36,1539.0,27.0,10
+89590,Milagro Select Barrel Reposado,100% Agave Tequila,750,42.75,Higher priced,July,7,14,598.5,10.5,3
+89610,Olmeca Altos Reposado,100% Agave Tequila,750,21.0,Lower priced,June,6,785,16485.0,588.75,70
+89610,Olmeca Altos Reposado,100% Agave Tequila,750,21.0,Lower priced,July,7,639,13419.0,479.25,68
+89617,Sauza Cien Anos Reposado,100% Agave Tequila,750,16.52,Lower priced,June,6,174,2874.48,130.5,25
+89617,Sauza Cien Anos Reposado,100% Agave Tequila,750,16.52,Lower priced,July,7,165,2725.8,123.75,28
+89621,Olmeca Altos Reposado,100% Agave Tequila,1750,16.05857143,Lower priced,June,6,161,6032.67,281.75,12
+89621,Olmeca Altos Reposado,100% Agave Tequila,1750,16.05857143,Lower priced,July,7,107,4009.29,187.25,10
+89624,Patron Reposado,100% Agave Tequila,375,43.5,Higher priced,June,6,320,6960.0,119.95,43
+89624,Patron Reposado,100% Agave Tequila,375,43.5,Higher priced,July,7,559,12158.25,209.55,71
+89626,Patron Reposado,100% Agave Tequila,750,42.75,Higher priced,June,6,1097,46896.75,822.75,149
+89626,Patron Reposado,100% Agave Tequila,750,42.75,Higher priced,July,7,435,18596.25,326.25,79
+89644,Patron Anejo,100% Agave Tequila,375,49.5,Higher priced,June,6,629,15567.75,235.84,67
+89644,Patron Anejo,100% Agave Tequila,375,49.5,Higher priced,July,7,91,2252.25,34.11,13
+89646,Patron Anejo,100% Agave Tequila,750,46.5,Higher priced,June,6,415,19297.5,311.25,69
+89646,Patron Anejo,100% Agave Tequila,750,46.5,Higher priced,July,7,831,38641.5,623.25,126
+89665,Hussongs Platinum Anejo,100% Agave Tequila,750,39.0,Higher priced,June,6,98,3822.0,73.5,30
+89665,Hussongs Platinum Anejo,100% Agave Tequila,750,39.0,Higher priced,July,7,98,3895.5,73.5,27
+89781,Sauza Gold Mini,100% Agave Tequila,50,121.5,Higher priced,June,6,235,1903.5,11.75,41
+89781,Sauza Gold Mini,100% Agave Tequila,50,121.5,Higher priced,July,7,95,769.5,4.75,26
+89786,Sauza Gold,Mixto Tequila,750,15.75,Lower priced,June,6,353,5559.75,264.75,53
+89786,Sauza Gold,Mixto Tequila,750,15.75,Lower priced,July,7,298,4693.5,223.5,51
+89787,Sauza Gold,Mixto Tequila,1000,13.3125,Lower priced,June,6,812,14413.0,812.0,56
+89787,Sauza Gold,Mixto Tequila,1000,13.3125,Lower priced,July,7,619,10987.25,619.0,42
+89796,Sauza Conmemorativo,100% Agave Tequila,750,22.5,Lower priced,June,6,100,2250.0,75.0,12
+89796,Sauza Conmemorativo,100% Agave Tequila,750,22.5,Lower priced,July,7,114,2565.0,85.5,15
+89836,Hornitos Reposado,100% Agave Tequila,750,20.25,Lower priced,June,6,1639,33189.75,1229.25,173
+89836,Hornitos Reposado,100% Agave Tequila,750,20.25,Lower priced,July,7,1126,22801.5,844.5,122
+89837,Hornitos Gold,100% Agave Tequila,1000,16.875,Lower priced,June,6,803,18067.5,803.0,78
+89837,Hornitos Gold,100% Agave Tequila,1000,16.875,Lower priced,July,7,756,17010.0,756.0,75
+89838,Hornitos Reposado,100% Agave Tequila,1750,15.42857143,Lower priced,June,6,729,26244.0,1275.75,36
+89838,Hornitos Reposado,100% Agave Tequila,1750,15.42857143,Lower priced,July,7,607,21852.0,1062.25,29
+89841,Hornitos Anejo,100% Agave Tequila / Mixto Tequila,750,23.61,Lower priced,June,6,95,2242.95,71.25,15
+89841,Hornitos Anejo,100% Agave Tequila / Mixto Tequila,750,23.61,Lower priced,July,7,51,1224.0,38.25,9
+89846,Tres Generaciones Anejo,100% Agave Tequila,750,31.49,Higher priced,June,6,296,9321.04,222.0,61
+89846,Tres Generaciones Anejo,100% Agave Tequila,750,31.49,Higher priced,July,7,290,9132.1,217.5,61
+89887,Torada Gold,Mixto Tequila,1000,7.4625,Lower priced,June,6,565,5621.75,565.0,16
+89887,Torada Gold,Mixto Tequila,1000,7.4625,Lower priced,July,7,596,5930.2,596.0,14
+89916,Tortilla Gold,Mixto Tequila,750,10.43,Lower priced,June,6,191,1992.13,143.25,37
+89916,Tortilla Gold,Mixto Tequila,750,10.43,Lower priced,July,7,205,2138.15,153.75,25
+902421,El Tesoro Anejo,100% Agave Tequila,750,51.0,Higher priced,June,6,0,0.0,0.0,0
+902421,El Tesoro Anejo,100% Agave Tequila,750,51.0,Higher priced,July,7,6,306.0,4.5,1
+902933,El Tesoro Reposado,100% Agave Tequila,750,47.25,Higher priced,June,6,0,0.0,0.0,0
+902933,El Tesoro Reposado,100% Agave Tequila,750,47.25,Higher priced,July,7,12,567.0,9.0,2
+903369,Hussongs Reposado,100% Agave Tequila,750,32.25,Higher priced,June,6,12,387.0,9.0,1
+903369,Hussongs Reposado,100% Agave Tequila,750,32.25,Higher priced,July,7,0,0.0,0.0,0
+987276,Casa Dragones Joven Sipping Tequila,100% Agave Tequila,750,240.0,Higher priced,June,6,3,720.0,2.25,1
+987276,Casa Dragones Joven Sipping Tequila,100% Agave Tequila,750,240.0,Higher priced,July,7,6,1485.0,4.5,1
+987279,Casa Dragones Blanco,100% Agave Tequila,750,59.25,Higher priced,June,6,12,711.0,9.0,2
+987279,Casa Dragones Blanco,100% Agave Tequila,750,59.25,Higher priced,July,7,18,1066.5,13.5,3
+987360,Clase Azul Plata,100% Agave Tequila,750,84.62,Higher priced,June,6,6,507.72,4.5,1
+987360,Clase Azul Plata,100% Agave Tequila,750,84.62,Higher priced,July,7,0,0.0,0.0,0
+987369,Codigo 1530 Tequila Blanco,100% Agave Tequila,750,37.5,Higher priced,June,6,6,225.0,4.5,1
+987369,Codigo 1530 Tequila Blanco,100% Agave Tequila,750,37.5,Higher priced,July,7,0,0.0,0.0,0
+987407,Jose Cuervo Especial Silver Flask,100% Agave Tequila,100,16.875,Lower priced,June,6,336,756.0,33.6,2
+987407,Jose Cuervo Especial Silver Flask,100% Agave Tequila,100,16.875,Lower priced,July,7,0,0.0,0.0,0
+987416,Jose Cuervo Tradicional Silver,100% Agave Tequila,750,23.97,Lower priced,June,6,12,287.64,9.0,1
+987416,Jose Cuervo Tradicional Silver,100% Agave Tequila,750,23.97,Lower priced,July,7,0,0.0,0.0,0
+987500,SOOH Dulce Vida Blanco 100prf,100% Agave Tequila,750,30.0,Higher priced,June,6,21,630.0,15.75,6
+987500,SOOH Dulce Vida Blanco 100prf,100% Agave Tequila,750,30.0,Higher priced,July,7,7,210.0,5.25,2
+987506,Gran Centenario Plata Tequila,100% Agave Tequila,750,44.25,Higher priced,June,6,12,531.0,9.0,1
+987506,Gran Centenario Plata Tequila,100% Agave Tequila,750,44.25,Higher priced,July,7,12,531.0,9.0,1
+987679,Fortaleza Tequila Blanco,100% Agave Tequila,750,39.26,Higher priced,June,6,0,0.0,0.0,0
+987679,Fortaleza Tequila Blanco,100% Agave Tequila,750,39.26,Higher priced,July,7,18,706.68,13.5,1
+987821,Hooters Silver Tequila,Mixto Tequila,1000,13.695,Lower priced,June,6,12,219.12,12.0,1
+987821,Hooters Silver Tequila,Mixto Tequila,1000,13.695,Lower priced,July,7,0,0.0,0.0,0
+988046,Maestro Dobel Silver Tequila,100% Agave Tequila,750,36.99,Higher priced,June,6,0,0.0,0.0,0
+988046,Maestro Dobel Silver Tequila,100% Agave Tequila,750,36.99,Higher priced,July,7,6,221.94,4.5,1
+988100,Monte Alban Silver,100% Agave Tequila,750,15.56,Lower priced,June,6,12,186.72,9.0,1
+988100,Monte Alban Silver,100% Agave Tequila,750,15.56,Lower priced,July,7,0,0.0,0.0,0
+988274,El Mayor Anejo Masters Collection-Buy the Barrel,100% Agave Tequila,750,0,No baseline,June,6,0,0.0,0.0,0
+988274,El Mayor Anejo Masters Collection-Buy the Barrel,100% Agave Tequila,750,0,No baseline,July,7,540,16200.0,405.0,2
+988414,Revolucion Silver,100% Agave Tequila,750,37.46,Higher priced,June,6,6,224.76,4.5,1
+988414,Revolucion Silver,100% Agave Tequila,750,37.46,Higher priced,July,7,0,0.0,0.0,0
+988449,Hussong's 100% Silver Tequila,100% Agave Tequila,750,30.95,Higher priced,June,6,0,0.0,0.0,0
+988449,Hussong's 100% Silver Tequila,100% Agave Tequila,750,30.95,Higher priced,July,7,12,387.6,9.0,2
+988458,Santo Fino Blanco Tequila,100% Agave Tequila,750,35.82,Higher priced,June,6,6,214.92,4.5,1
+988458,Santo Fino Blanco Tequila,100% Agave Tequila,750,35.82,Higher priced,July,7,0,0.0,0.0,0
+988472,Hooters Gold Tequia,Mixto Tequila,1000,13.695,Lower priced,June,6,12,219.12,12.0,1
+988472,Hooters Gold Tequia,Mixto Tequila,1000,13.695,Lower priced,July,7,0,0.0,0.0,0
+988528,Cantera Negra Tequila Reposado,100% Agave Tequila,750,40.5,Higher priced,June,6,0,0.0,0.0,0
+988528,Cantera Negra Tequila Reposado,100% Agave Tequila,750,40.5,Higher priced,July,7,6,288.0,4.5,1
+988633,Tequila Ocho Plata,100% Agave Tequila,750,37.59,Higher priced,June,6,6,225.54,4.5,1
+988633,Tequila Ocho Plata,100% Agave Tequila,750,37.59,Higher priced,July,7,18,676.62,13.5,2
+988709,Tears of Llorona,100% Agave Tequila,1000,146.22,Higher priced,June,6,12,2339.52,12.0,2
+988709,Tears of Llorona,100% Agave Tequila,1000,146.22,Higher priced,July,7,6,1169.76,6.0,1
+988737,SOOH Torada White Tequila,100% Agave Tequila,1000,7.47,Lower priced,June,6,28,278.88,28.0,3
+988737,SOOH Torada White Tequila,100% Agave Tequila,1000,7.47,Lower priced,July,7,79,786.84,79.0,5
+988780,Tres Agave Tequila Blanco,100% Agave Tequila,750,26.51,Higher priced,June,6,6,159.06,4.5,1
+988780,Tres Agave Tequila Blanco,100% Agave Tequila,750,26.51,Higher priced,July,7,0,0.0,0.0,0
+988861,HA Expresiones Corazon Anejo George T Stagg Finish,100% Agave Tequila,750,60.0,Higher priced,June,6,15,900.0,11.25,15
+988861,HA Expresiones Corazon Anejo George T Stagg Finish,100% Agave Tequila,750,60.0,Higher priced,July,7,0,0.0,0.0,0
+988915,Codigo 1530 Tequila Anejo,100% Agave Tequila,750,90.0,Higher priced,June,6,30,2700.0,22.5,7
+988915,Codigo 1530 Tequila Anejo,100% Agave Tequila,750,90.0,Higher priced,July,7,0,0.0,0.0,0
+988984,Tequila Padre Azul Reposado,100% Agave Tequila,750,59.69,Higher priced,June,6,0,0.0,0.0,0
+988984,Tequila Padre Azul Reposado,100% Agave Tequila,750,59.69,Higher priced,July,7,12,716.28,9.0,1
+989235,Corazon Reposado Buy the Barrel,100% Agave Tequila,750,20.63,Lower priced,June,6,24,495.12,18.0,2
+989235,Corazon Reposado Buy the Barrel,100% Agave Tequila,750,20.63,Lower priced,July,7,0,0.0,0.0,0
+989289,Kirkland Signature Tequila Silver,100% Agave Tequila,1750,8.02040816,Lower priced,June,6,1008,19706.4,1764.0,2
+989289,Kirkland Signature Tequila Silver,100% Agave Tequila,1750,8.02040816,Lower priced,July,7,1680,32844.0,2940.0,3
+989290,Kirkland Signature Tequila Anejo,100% Agave Tequila,1000,19.305,Lower priced,June,6,1584,40772.16,1584.0,3
+989290,Kirkland Signature Tequila Anejo,100% Agave Tequila,1000,19.305,Lower priced,July,7,1056,27181.44,1056.0,2
+989330,Herradura Selection Suprema,100% Agave Tequila,750,224.9,Higher priced,June,6,3,674.7,2.25,1
+989330,Herradura Selection Suprema,100% Agave Tequila,750,224.9,Higher priced,July,7,0,0.0,0.0,0
+989346,"Corralejo 99,000 Horas Anejo",100% Agave Tequila,750,40.95,Higher priced,June,6,6,245.7,4.5,1
+989346,"Corralejo 99,000 Horas Anejo",100% Agave Tequila,750,40.95,Higher priced,July,7,6,245.7,4.5,1
+989458,Hacienda Vieja Reposado Tequila,100% Agave Tequila,750,21.0,Lower priced,June,6,12,252.0,9.0,1
+989458,Hacienda Vieja Reposado Tequila,100% Agave Tequila,750,21.0,Lower priced,July,7,0,0.0,0.0,0
+989529,Fortaleza Tequila Reposado,100% Agave Tequila,750,47.01,Higher priced,June,6,0,0.0,0.0,0
+989529,Fortaleza Tequila Reposado,100% Agave Tequila,750,47.01,Higher priced,July,7,29,1363.29,21.75,3
+989532,Familia Camarena Reposado,100% Agave Tequila,375,15.0,Lower priced,June,6,24,180.0,9.0,1
+989532,Familia Camarena Reposado,100% Agave Tequila,375,15.0,Lower priced,July,7,0,0.0,0.0,0
+989622,1921 Tequila Anejo,Mixto Tequila,750,45.0,Higher priced,June,6,12,540.0,9.0,1
+989622,1921 Tequila Anejo,Mixto Tequila,750,45.0,Higher priced,July,7,0,0.0,0.0,0
+989679,Maestro Dobel Reposado Tequila,100% Agave Tequila,750,35.75,Higher priced,June,6,6,214.5,4.5,1
+989679,Maestro Dobel Reposado Tequila,100% Agave Tequila,750,35.75,Higher priced,July,7,0,0.0,0.0,0
+989960,Tequila Ocho Anejo,100% Agave Tequila,750,51.0,Higher priced,June,6,0,0.0,0.0,0
+989960,Tequila Ocho Anejo,100% Agave Tequila,750,51.0,Higher priced,July,7,12,612.0,9.0,2
+994402,Number Juan Reposado,100% Agave Tequila,750,57.0,Higher priced,June,6,6,342.0,4.5,1
+994402,Number Juan Reposado,100% Agave Tequila,750,57.0,Higher priced,July,7,6,342.0,4.5,1
+994403,Number Juan Extra Anejo,100% Agave Tequila,750,94.5,Higher priced,June,6,6,567.0,4.5,1
+994403,Number Juan Extra Anejo,100% Agave Tequila,750,94.5,Higher priced,July,7,0,0.0,0.0,0
+994768,Don Ramon Tequila A�ejo,100% Agave Tequila,750,31.5,Higher priced,June,6,6,189.0,4.5,1
+994768,Don Ramon Tequila A�ejo,100% Agave Tequila,750,31.5,Higher priced,July,7,0,0.0,0.0,0
+995002,Don Ramon Tequila Silver,100% Agave Tequila,750,22.5,Lower priced,June,6,18,405.0,13.5,1
+995002,Don Ramon Tequila Silver,100% Agave Tequila,750,22.5,Lower priced,July,7,0,0.0,0.0,0
+995003,Don Ramon Tequila Reposado,100% Agave Tequila,750,25.5,Higher priced,June,6,18,459.0,13.5,3
+995003,Don Ramon Tequila Reposado,100% Agave Tequila,750,25.5,Higher priced,July,7,0,0.0,0.0,0
+995004,Don Ramon Tequila Reserva Reposado,100% Agave Tequila,750,28.5,Higher priced,June,6,6,171.0,4.5,1
+995004,Don Ramon Tequila Reserva Reposado,100% Agave Tequila,750,28.5,Higher priced,July,7,0,0.0,0.0,0

@@ -1,3 +1,17 @@
+# Iowa tequila: Business questions and planning decisions
+
+## New: Did higher-priced tequila hold up better?
+
+The follow-up examines fixed price groups, product concentration and comparable-store cohorts before recommending a forecast change.
+
+- [Five-page executive Power BI report](premium-review/Iowa_Tequila_Executive_Review.pdf)
+- [Definitions, APA references, editable Power BI project and reproducible notebook](premium-review/)
+- [Run the analysis on Kaggle](https://www.kaggle.com/code/robbypacheco/iowa-tequila-july-orders-and-a-planning-question)
+
+Higher-priced bottles fell 22.7%, versus 7.7% for the lower-priced group. The $25-per-750-mL cutoff is an exploratory Iowa purchase-price proxy, not an official DISCUS tier. Retailer purchases cannot establish consumer trading down. Review the drivers before making a broad forecast adjustment.
+
+---
+
 # Iowa Tequila Market Entry | 2021
 
 **Iowa retailers bought 9.7% fewer tequila bottles in July 2021 than in June, even with the Fourth of July on the calendar.**

@@ -1,0 +1,78 @@
+{
+  "source_sha256": "3ce95f96f7bc272ec7c9f120117ed3eae497dcd996d2ac0769cb8c9a57f53dde",
+  "definition_version": "1.0",
+  "cutoff": 25,
+  "source_rows_june_july": 24610,
+  "products": 214,
+  "model_product_month_rows": 428,
+  "duplicate_invoice_lines": 0,
+  "negative_bottle_lines": 0,
+  "groups": {
+    "Higher priced": {
+      "b": [
+        38217.0,
+        29543.0
+      ],
+      "l": [
+        25846.630000000005,
+        19675.610000000004
+      ],
+      "d": [
+        1561598.26,
+        1152169.33
+      ]
+    },
+    "Lower priced": {
+      "b": [
+        114976.0,
+        106145.0
+      ],
+      "l": [
+        95163.02,
+        88991.08
+      ],
+      "d": [
+        1813121.43,
+        1638163.39
+      ]
+    },
+    "No baseline": {
+      "b": [
+        0.0,
+        2614.0
+      ],
+      "l": [
+        0.0,
+        1757.99
+      ],
+      "d": [
+        0.0,
+        75827.61
+      ]
+    }
+  },
+  "sensitivity": [
+    [
+      "$20",
+      20,
+      -0.17408227635729145,
+      -0.0761734819262948
+    ],
+    [
+      "$25",
+      25,
+      -0.2269670565455164,
+      -0.07680733370442527
+    ],
+    [
+      "$30",
+      30,
+      -0.23731459797033572,
+      -0.07487677088001099
+    ]
+  ],
+  "excel_reconciliation": "214 product baselines and June/July bottle values matched",
+  "source_scope": "Retailer purchases, not POS",
+  "validation": "Source totals, cohort aggregates and driver bridge reconciled. Refreshed and saved in Power BI Desktop. Final executive page and four supporting pages visually checked; chart values, labels and spacing verified. Participant names absent from report and companion text.",
+  "executive_revision": "1.1"
+}

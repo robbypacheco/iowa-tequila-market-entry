@@ -1,0 +1,56 @@
+// Monthly Purchases
+Bottles Purchased = SUM('Monthly Purchases'[Bottle Quantity])
+
+// Monthly Purchases
+Wholesale Sales = SUM('Monthly Purchases'[Tequila Dollars])
+
+// Spirits Market
+Wholesale Value = SUM('Spirits Market'[Wholesale Dollars])
+
+// Price Review
+Review bottles purchased = SUM('Price Review'[Bottle quantity])
+
+// Price Review
+June bottles = CALCULATE([Review bottles purchased], 'Price Review'[Month number] = 6)
+
+// Price Review
+July bottles = CALCULATE([Review bottles purchased], 'Price Review'[Month number] = 7)
+
+// Price Review
+Bottle change pct = DIVIDE([July bottles] - [June bottles], [June bottles])
+
+// Price Review
+Liters purchased = SUM('Price Review'[Liters])
+
+// Price Review
+June liters = CALCULATE([Liters purchased], 'Price Review'[Month number] = 6)
+
+// Price Review
+July liters = CALCULATE([Liters purchased], 'Price Review'[Month number] = 7)
+
+// Price Review
+Liter change pct = DIVIDE([July liters] - [June liters], [June liters])
+
+// Price Review
+Recorded purchase dollars = SUM('Price Review'[Purchase dollars])
+
+// Price Review
+Unclassified July share = DIVIDE(CALCULATE([July bottles], REMOVEFILTERS('Price Review'), 'Price Review'[Price group] = "No baseline"), CALCULATE([July bottles], REMOVEFILTERS('Price Review')))
+
+// Cutoff Sensitivity
+Higher priced change = AVERAGE('Cutoff Sensitivity'[Higher change])
+
+// Cutoff Sensitivity
+Lower priced change = AVERAGE('Cutoff Sensitivity'[Lower change])
+
+// Executive Comparison
+Group change = DIVIDE(SUM('Executive Comparison'[July])-SUM('Executive Comparison'[June]),SUM('Executive Comparison'[June]))
+
+// Decline Drivers
+Driver bottle change = SUM('Decline Drivers'[Bottle delta])
+
+// Cohort Review
+Higher cohort change = CALCULATE(DIVIDE(SUM('Cohort Review'[July])-SUM('Cohort Review'[June]),SUM('Cohort Review'[June])), 'Cohort Review'[Group] = "Higher priced")
+
+// Cohort Review
+Lower cohort change = CALCULATE(DIVIDE(SUM('Cohort Review'[July])-SUM('Cohort Review'[June]),SUM('Cohort Review'[June])), 'Cohort Review'[Group] = "Lower priced")
