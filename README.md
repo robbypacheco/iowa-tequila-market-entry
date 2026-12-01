@@ -1,5 +1,11 @@
 # Iowa tequila: Business questions and planning decisions
 
+## Final week: What else moved in July?
+
+[June and July bottle counts for all nine spirits groups](june-july-spirits-orders.csv) · [Python calculation](compare_june_july_orders.py) · [Tequila product-by-month data](premium-review/Price_Review_Product_Month.csv)
+
+From the repository root, run `python compare_june_july_orders.py "path/to/source.zip"` with the original Iowa dataset. The script uses the same category mapping as the Power BI market review and prints the table as CSV. Percent change is 100 × (July − June) / June. Counts measure retailer orders across bottle sizes. The higher-priced tequila and Patrón calculations are in section 10 of the [GitHub notebook](premium-review/iowa-tequila-july-planning.ipynb).
+
 ## New: Did higher-priced tequila hold up better?
 
 The follow-up examines fixed price groups, product concentration and comparable-store cohorts before recommending a forecast change.
